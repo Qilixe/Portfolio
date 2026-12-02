@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html class="prevent-select" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="Liam P. — Developer & Tech Enthusiast. Portfolio, background and contact." />
+    <title>Liam P. — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a class="Name" href="#">Liam<span class="dot">.</span></a>
+        <nav>
+            <a href="#overview">Home</a>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#cv">CV</a>
+            <a href="#social">Social</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="overview" class="overview home">
+            <div class="prof-img">
+                <img src="profile.png" alt="Profile image">
+            </div>
+            <div class="home-content">
+                <span class="eyebrow mono">$ whoami</span>
+                <h1>Liam P.</h1>
+                <p class="tagline">| <span class="type-wrap"><span class="type-target" id="typeTarget" aria-live="polite"></span><span class="caret" aria-hidden="true"></span></span></p>
+                <a href="#social" class="btn">Hire Me</a>
+            </div>
+        </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <span class="eyebrow mono">// about</span>
+        <h2 class="section-title">About Me</h2>
+        <p class="ph-block">Hello World, my name is Liam Platelle, residing in the field of cyber security & (great accomplishment). i strive to optimize & hone my IT skills for any cyber defensive roles</p>
+    </section>
+
+    <!-- Background -->
+    <section id="experience" class="experience">
+        <span class="eyebrow mono">// background</span>
+        <h2 class="section-title">Background</h2>
+
+        <div class="experience-grid">
+
+            <!-- Certifications -->
+            <div class="experience-card">
+                <div class="card-header">
+                    <div class="experience-icon">
+                        <img src="certificate.png" alt="Certificate icon">
+                    </div>
+                    <span class="card-title">Certifications</span>
+                </div>
+                <div class="tags">
+		    <span class="tag">Microsoft</span>
+                    <span class="tag">Hardware</span>
+                    <span class="tag">OS</span>
+                </div>
+                <ul class="detail-list">
+		    <li><strong>CompTIA</strong> - Security+ & CySA+</li>
+		    <li><strong>Microsoft</strong> - Azure Fundementals</li>
+                    <li><strong>Cisco</strong> — Computer Hardware &amp; Operating Systems</li>
+                </ul>
+                <ul class="detail-list overflow-list" id="certs-more">
+                    <li class="ph">Additional empty</li>
+                </ul>
+                <button class="show-more" onclick="toggleMore('certs-more', this)">+ Show more</button>
+            </div>
+
+            <!-- Experience -->
+            <div class="experience-card">
+                <div class="card-header">
+                    <div class="experience-icon">
+                        <img src="experience.png" alt="Experience icon">
+                    </div>
+                    <span class="card-title">Experience</span>
+                </div>
+                <div class="tags">
+                    <span class="tag violet">Volunteer</span>
+                    <span class="tag violet">Technical</span>
+                </div>
+                <ul class="detail-list">
+                    <li><strong>Cape of Good Hope SPCA</strong> (Admin Volunteer) (3 Months) </li>
+                    <li class="ph">empty</li>
+                </ul>
+                <ul class="detail-list overflow-list" id="exp-more">
+                    <li class="ph">Additional empty</li>
+                </ul>
+                <button class="show-more" onclick="toggleMore('exp-more', this)">+ Show more</button>
+            </div>
+
+            <!-- Training-->
+            <div class="experience-card">
+                <div class="card-header">
+                    <div class="experience-icon">
+                        <img src="training.png" alt="Training icon">
+                    </div>
+                    <span class="card-title">Training</span>
+                </div>
+                <div class="tags">
+                    <span class="tag">CompTIA</span>
+                    <span class="tag">Cisco</span>
+                </div>
+                <ul class="detail-list">
+                    <li><strong>CompTIA</strong> — SecurityX, PenTest+, A+, Linux+, Network+</li>
+                    <li class="ph">empty</li>
+                </ul>
+                <ul class="detail-list overflow-list" id="train-more">
+                    <li class="ph">Additional empty</li>
+                </ul>
+                <button class="show-more" onclick="toggleMore('train-more', this)">+ Show more</button>
+            </div>
+
+            <!-- Projects -->
+            <div class="experience-card">
+                <div class="card-header">
+                    <div class="experience-icon">
+                        <img src="projects.png" alt="Projects icon">
+                    </div>
+                    <span class="card-title">Projects</span>
+                </div>
+                <div class="tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">Security</span>
+                </div>
+                <ul class="detail-list">
+                    <li><strong>Password Manager</strong> — Secure local credential storage</li>
+                    <li class="ph">empty</li>
+                </ul>
+                <ul class="detail-list overflow-list" id="proj-more">
+                    <li class="ph">Additional empty</li>
+                </ul>
+                <button class="show-more" onclick="toggleMore('proj-more', this)">+ Show more</button>
+            </div>
+
+            <!-- Miscellaneous -->
+            <div class="experience-card">
+                <div class="card-header">
+                    <div class="experience-icon">
+                        <img src="miscellaneous.png" alt="Miscellaneous icon">
+                    </div>
+                    <span class="card-title">Miscellaneous</span>
+                </div>
+                <div class="tags">
+                    <span class="tag">Other</span>
+                </div>
+                <ul class="detail-list">
+                    <li class="ph">Side achievements or etc</li>
+                    <li class="ph">empty</li>
+                </ul>
+                <ul class="detail-list overflow-list" id="misc-more">
+                    <li class="ph">Additional empty</li>
+                </ul>
+                <button class="show-more" onclick="toggleMore('misc-more', this)">+ Show more</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CV DOWNLOAD -->
+    <section id="cv" class="cv-section">
+        <div class="cv-text">
+            <span class="eyebrow mono">// resume</span>
+            <h2 class="section-title">Curriculum Vitae</h2>
+            <p>Download my full CV to learn more about my background, skills, and experience.</p>
+        </div>
+        <div class="cv-download-box">
+            <div class="cv-file-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="12" y1="18" x2="12" y2="12"/>
+                    <polyline points="9 15 12 18 15 15"/>
+                </svg>
+            </div>
+            <div class="cv-file-info">
+                <div class="cv-name">Liam's CV.pdf</div>
+                <div class="cv-meta">PDF · Last updated 2025</div>
+            </div>
+            <a href="Liams-CV.pdf" download class="btn-outline">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="7 10 12 15 17 10"/>
+                    <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                Download
+            </a>
+        </div>
+    </section>
+
+    <!-- SOCIAL -->
+    <section id="social" class="Social">
+        <span class="eyebrow mono center">// contact</span>
+        <h2 class="section-title center-title">Social</h2>
+
+        <!-- Email contact -->
+        <div class="email-contact">
+            <p class="email-label">Get in touch</p>
+            <button class="email-link" onclick="copyEmail(this)" data-email="liam.kad3@gmail.com">
+                <span class="email-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="4" width="20" height="16" rx="2"/>
+                        <polyline points="2,4 12,13 22,4"/>
+                    </svg>
+                </span>
+                <span class="email-text">liam.kad3@gmail.com</span>
+                <span class="copy-hint">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="9" y="9" width="13" height="13" rx="2"/>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                    </svg>
+                </span>
+            </button>
+        </div>
+
+        <div class="social-divider"></div>
+
+        <div class="social-row">
+	    <a href="https://tryhackme.com/p/Qilixe" target="_blank" class="social-icon" aria-label="TryHackMe">
+                <img src="linkedin.png" alt="Linkedin icon">
+            </a>
+	    <a href="https://tryhackme.com/p/Qilixe" target="_blank" class="social-icon" aria-label="TryHackMe">
+                <img src="tryhackme.png" alt="TryHackMe icon">
+            </a>
+            <a href="https://github.com/Qilixe" target="_blank" class="social-icon" aria-label="GitHub">
+                <img src="github.png" alt="GitHub icon">
+            </a>
+            <a href="https://leetcode.com/u/Qilix/" target="_blank" class="social-icon" aria-label="LeetCode">
+                <img src="leetcode.png" alt="LeetCode icon">
+            </a>
+            <a href="https://x.com/qil1xe" target="_blank" class="social-icon" aria-label="X (Twitter)">
+                <img src="X.png" alt="X icon">
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Liam P.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
